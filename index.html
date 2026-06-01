@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- The above 4 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+    <!-- Title -->
+    <title> Cooking Companion</title>
+
+    
+    <link rel="icon" href="./img/core-img/logo2.png">
+
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+ 
+    <!-- Search Wrapper -->
+    <div class="search-wrapper">
+        <!-- Close Btn -->
+        <div class="close-btn"><i class="fa fa-times" aria-hidden="true"></i></div>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <form action="#" method="post">
+                        <input type="search" name="search" placeholder="Type any keywords...">
+                        <button type="submit"><i class="fa fa-search" aria-hidden="true"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ##### Header Area Start ##### -->
+    <header class="header-area">
+        <!-- Navbar Area -->
+        <div class="delicious-main-menu">
+            <div class="classy-nav-container breakpoint-off">
+                <div class="container">
+                    <!-- Menu -->
+                    <nav class="classy-navbar justify-content-between" id="deliciousNav">
+                        
+                        <!-- Logo -->
+                        <a class="navbar-brand" href="index.html">
+                        <img src="img/core-img/logo2.png" alt="Cooking Companion" height="800px" width="200px"></a>
+
+                        <!-- Navbar Toggler -->
+                        <div class="classy-navbar-toggler">
+                            <span class="navbarToggler"><span></span><span></span><span></span></span>
+                        </div>
+
+                        <!-- Menu -->
+                        <div class="classy-menu">
+
+                            <!-- close btn -->
+                            <div class="classycloseIcon">
+                                <div class="cross-wrap"><span class="top"></span><span class="bottom"></span></div>
+                            </div>
+
+                            <!-- Nav Start -->
+                            <div class="classynav">
+                                <ul>
+                                    <li class="active"><a href="index.html">Home</a></li>
+                                    <li><a href="Page1RecipePost.html">recipies</a></li>
+                                    <li><a href="./subscription.html">subscribe</a></li>
+                                    <li><a href="./chef.html">chef hire</a></li>
+                                    <li><a href="login.html" class="profile-icon">
+                                            <i class="fa fa-user"></i>
+                                        </a>
+                                    </li>
+                                </ul>
+
+                                <!-- Newsletter Form -->
+                                <div class="search-btn">
+                                    <i class="fa fa-search" aria-hidden="true"></i>
+                                </div>
+
+                            </div>
+                            <!-- Nav End -->
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ##### Header Area End ##### -->
+
+    <!-- ##### Hero Area Start ##### -->
+    <section class="hero-area">
+        <div class="hero-slides owl-carousel">
+            <!-- Single Hero Slide -->
+            <div class="single-hero-slide bg-img" style="background-image: url(img/bg-img/gulab-jamun-desi-ghee.jpg);">
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-12 col-md-9 col-lg-7 col-xl-6">
+                            <div class="hero-slides-content" data-animation="fadeInUp" data-delay="100ms">
+                                <h2 data-animation="fadeInUp" data-delay="300ms">Delicios Homemade gulab jamun</h2>
+                                <p data-animation="fadeInUp" data-delay="700ms">Gulab jamun is a popular Indian subcontinent dessert consisting of soft, deep-fried dumplings made from khoya (reduced milk solids) and flour. These golden-brown balls are soaked in a sugary syrup flavored with cardamom, rose water, or saffron.</p>
+                                <a href="#" class="btn delicious-btn" data-animation="fadeInUp" data-delay="1000ms">See recipe</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Single Hero Slide -->
+            <div class="single-hero-slide bg-img" style="background-image: url(img/bg-img/butter_chicken.jpg);">
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-12 col-md-9 col-lg-7 col-xl-6">
+                            <div class="hero-slides-content" data-animation="fadeInUp" data-delay="100ms">
+                                <h2 data-animation="fadeInUp" data-delay="300ms">desi butter chicken</h2>
+                                <p data-animation="fadeInUp" data-delay="700ms">Butter chicken, or murgh makhani, is a popular Indian dish featuring tender, marinated chicken simmered in a rich, creamy, and mildly spiced tomato-based gravy. It is characterized by its velvety texture, aromatic spices like garam masala and fenugreek, and a distinct buttery taste, usually served with naan or rice</p>
+                                <a href="#" class="btn delicious-btn" data-animation="fadeInUp" data-delay="1000ms">See recipe</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Single Hero Slide -->
+            <div class="single-hero-slide bg-img" style="background-image: url(img/bg-img/hq720.jpg);">
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-12 col-md-9 col-lg-7 col-xl-6">
+                            <div class="hero-slides-content" data-animation="fadeInUp" data-delay="100ms">
+                                <h2 data-animation="fadeInUp" data-delay="300ms">Delicios paneer satay</h2>
+                                <p data-animation="fadeInUp" data-delay="700ms">Paneer Satay is a flavorful vegetarian appetizer featuring cubes of Indian paneer (cottage cheese) marinated in spices, skewered, and grilled or pan-fried, offering smoky, savory, and tangy notes, typically served with a rich, nutty peanut dipping sauce. It's an Indian twist on traditional satay, combining soft paneer with a vibrant marinade (often yogurt, ginger-garlic, lemon, chili) and charring to create a delicious bite, perfect as a starter. </p>
+                                <a href="#" class="btn delicious-btn" data-animation="fadeInUp" data-delay="1000ms">See recipe</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ##### Hero Area End ##### -->
+
+<br><br><br>
+    <!-- ##### Best recipe Area Start ##### -->
+    <section class="best-recipe-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="section-heading">
+                        <h3>THE BEST RECIPIES</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- Single Best recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-best-recipe-area mb-30">
+                        <img src="img/bg-img/chicken_dum_biryani.jpg" height="380px" width="466px" alt="">
+                        <div class="recipe-content">
+                            <a href="Page1RecipePost.html">
+                                <h5>chicken biryani</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Single Best recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-best-recipe-area mb-30">
+                        <img src="img/bg-img/masala-dosa-recipe-.jpg" alt="">
+                        <div class="recipe-content">
+                            <a href="Page1RecipePost.html">
+                                <h5>masala dosa</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Single Best recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-best-recipe-area mb-30">
+                        <img src="img/bg-img/chole.jpg" alt="">
+                        <div class="recipe-content">
+                            <a href="Page1RecipePost.html">
+                                <h5>chole bhature</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Single Best recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-best-recipe-area mb-30">
+                        <img src="img/bg-img/pav-bhaji.jpg" alt="">
+                        <div class="recipe-content">
+                            <a href="Page1RecipePost.html">
+                                <h5>pav bhaji</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Single Best recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-best-recipe-area mb-30">
+                        <img src="img/bg-img/Tandoori-Chicken-Recipe.jpg" alt="">
+                        <div class="recipe-content">
+                            <a href="Page1RecipePost.html">
+                                <h5>tandoori chicken</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Single Best recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-best-recipe-area mb-30">
+                        <img src="img/bg-img/Easy-Mutton-Curry-4.jpg" alt="">
+                        <div class="recipe-content">
+                            <a href="Page1RecipePost.html">
+                                <h5>mutton curry</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ##### Best recipe Area End ##### -->
+
+    <!-- ##### CTA Area Start ##### -->
+    <section class="cta-area bg-img bg-overlay" style="background-image: url(img/bg-img/bg4.jpg);">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-12">
+                    <!-- Cta Content -->
+                    <div class="cta-content text-center">
+                        <h2>Discover New Recipies</h2>
+                        <p>Cooking Companion is a platform created for people who love cooking and exploring new flavors. Whether you are a beginner in the kitchen or an experienced home chef, our goal is to make cooking easier, more enjoyable, and more creative.On Cooking Companion, you can discover a wide range of delicious recipes shared by other food enthusiasts and chefs. Each recipe includes clear instructions, ingredients, and helpful details to guide you through the cooking process step by step.</p>
+                        <a href="Page1RecipePost.html" class="btn delicious-btn">Discover all the recipies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ##### CTA Area End ##### -->
+
+    <!-- ##### Small recipe Area Start ##### -->
+    <section class="small-recipe-area section-padding-80-0">
+        <div class="container">
+            <div class="row">
+
+                <!-- Small recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-small-recipe-area d-flex">
+                        <!-- recipe Thumb -->
+                        <div class="recipe-thumb">
+                            <img src="img/bg-img/sr1.jpg" alt="">
+                        </div>
+                        <!-- recipe Content -->
+                        <div class="recipe-content">
+                            <span>January 04, 2018</span>
+                            <a href="Page1RecipePost.html">
+                                <h5>Homemade italian pasta</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                            <p>2 Comments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-small-recipe-area d-flex">
+                        <!-- recipe Thumb -->
+                        <div class="recipe-thumb">
+                            <img src="img/bg-img/sr2.jpg" alt="">
+                        </div>
+                        <!-- recipe Content -->
+                        <div class="recipe-content">
+                            <span>January 04, 2018</span>
+                            <a href="Page1RecipePost.html">
+                                <h5>Baked Bread</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                            <p>2 Comments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-small-recipe-area d-flex">
+                        <!-- recipe Thumb -->
+                        <div class="recipe-thumb">
+                            <img src="img/bg-img/sr3.jpg" alt="">
+                        </div>
+                        <!-- recipe Content -->
+                        <div class="recipe-content">
+                            <span>January 04, 2018</span>
+                            <a href="Page1RecipePost.html">
+                                <h5>Scalops on salt</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                            <p>2 Comments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-small-recipe-area d-flex">
+                        <!-- recipe Thumb -->
+                        <div class="recipe-thumb">
+                            <img src="img/bg-img/sr4.jpg" alt="">
+                        </div>
+                        <!-- recipe Content -->
+                        <div class="recipe-content">
+                            <span>January 04, 2018</span>
+                            <a href="Page1RecipePost.html">
+                                <h5>Fruits on plate</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                            <p>2 Comments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-small-recipe-area d-flex">
+                        <!-- recipe Thumb -->
+                        <div class="recipe-thumb">
+                            <img src="img/bg-img/sr5.jpg" alt="">
+                        </div>
+                        <!-- recipe Content -->
+                        <div class="recipe-content">
+                            <span>January 04, 2018</span>
+                            <a href="Page1RecipePost.html">
+                                <h5>Macaroons</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                            <p>2 Comments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-small-recipe-area d-flex">
+                        <!-- recipe Thumb -->
+                        <div class="recipe-thumb">
+                            <img src="img/bg-img/sr6.jpg" alt="">
+                        </div>
+                        <!-- recipe Content -->
+                        <div class="recipe-content">
+                            <span>January 04, 2018</span>
+                            <a href="Page1RecipePost.html">
+                                <h5>Chocolate tart</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                            <p>2 Comments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-small-recipe-area d-flex">
+                        <!-- recipe Thumb -->
+                        <div class="recipe-thumb">
+                            <img src="img/bg-img/sr7.jpg" alt="">
+                        </div>
+                        <!-- recipe Content -->
+                        <div class="recipe-content">
+                            <span>January 04, 2018</span>
+                            <a href="Page1RecipePost.html">
+                                <h5>Berry Desert</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                            <p>2 Comments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-small-recipe-area d-flex">
+                        <!-- recipe Thumb -->
+                        <div class="recipe-thumb">
+                            <img src="img/bg-img/sr8.jpg" alt="">
+                        </div>
+                        <!-- recipe Content -->
+                        <div class="recipe-content">
+                            <span>January 04, 2018</span>
+                            <a href="Page1RecipePost.html">
+                                <h5>Zucchini Grilled on peper</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                            <p>2 Comments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Small recipe Area -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="single-small-recipe-area d-flex">
+                        <!-- recipe Thumb -->
+                        <div class="recipe-thumb">
+                            <img src="img/bg-img/sr9.jpg" alt="">
+                        </div>
+                        <!-- recipe Content -->
+                        <div class="recipe-content">
+                            <span>January 04, 2018</span>
+                            <a href="Page1RecipePost.html">
+                                <h5>Chicken Salad</h5>
+                            </a>
+                            <div class="ratings">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-o" aria-hidden="true"></i>
+                            </div>
+                            <p>2 Comments</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ##### Small recipe Area End ##### -->
+
+    
+
+    <!-- ##### Follow Us Instagram Area Start ##### -->
+    <div class="follow-us-instagram">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h5>Follow Us Instragram</h5>
+                </div>
+            </div>
+        </div>
+        <!-- Instagram Feeds -->
+        <div class="insta-feeds d-flex flex-wrap">
+            <!-- Single Insta Feeds -->
+            <div class="single-insta-feeds">
+                <img src="img/bg-img/insta1.jpg" alt="">
+                <!-- Icon -->
+                <div class="insta-icon">
+                    <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <!-- Single Insta Feeds -->
+            <div class="single-insta-feeds">
+                <img src="img/bg-img/insta2.jpg" alt="">
+                <!-- Icon -->
+                <div class="insta-icon">
+                    <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <!-- Single Insta Feeds -->
+            <div class="single-insta-feeds">
+                <img src="img/bg-img/insta3.jpg" alt="">
+                <!-- Icon -->
+                <div class="insta-icon">
+                    <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <!-- Single Insta Feeds -->
+            <div class="single-insta-feeds">
+                <img src="img/bg-img/insta4.jpg" alt="">
+                <!-- Icon -->
+                <div class="insta-icon">
+                    <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <!-- Single Insta Feeds -->
+            <div class="single-insta-feeds">
+                <img src="img/bg-img/insta5.jpg" alt="">
+                <!-- Icon -->
+                <div class="insta-icon">
+                    <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <!-- Single Insta Feeds -->
+            <div class="single-insta-feeds">
+                <img src="img/bg-img/insta6.jpg" alt="">
+                <!-- Icon -->
+                <div class="insta-icon">
+                    <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <!-- Single Insta Feeds -->
+            <div class="single-insta-feeds">
+                <img src="img/bg-img/insta7.jpg" alt="">
+                <!-- Icon -->
+                <div class="insta-icon">
+                    <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ##### Follow Us Instagram Area End ##### -->
+
+    <!-- ##### Footer Area Start ##### -->
+  <br>
+   <br>
+    <br>
+    <!-- ##### Footer Area Start ##### -->
+
+    <!-- ##### All Javascript Files ##### -->
+    <!-- jQuery-2.2.4 js -->
+    <script src="js/jquery/jquery-2.2.4.min.js"></script>
+    <!-- Popper js -->
+    <script src="js/bootstrap/popper.min.js"></script>
+    <!-- Bootstrap js -->
+    <script src="js/bootstrap/bootstrap.min.js"></script>
+    <!-- All Plugins js -->
+    <script src="js/plugins/plugins.js"></script>
+    <!-- Active js -->
+    <script src="js/active.js"></script>
+</body>
+
+</html>
